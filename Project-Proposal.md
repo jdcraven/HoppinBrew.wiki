@@ -1,15 +1,23 @@
 New England Institute of Technology
+
 1 New England Tech Boulevard
+
 East Greenwich, RI 02818
+
 March 26, 2018
 
 To Scott Gooch,
+
 Business Opportunity Problem
-We seek your approval to design and build an application that reviews micro-breweries.  Craft beer has become a more popular trend and beer lovers are constantly looking for new craft beers to try locally wherever they are.  Our focus is to provide an application that a user can use wherever they are to find breweries where they are.  We will build a server side application that manages the reviews with a .Net web API and stores in an SQL server database.  I will utilize google maps API’s to search for breweries in a nearby area.  The application front end will be developed as a web application using Angular JS that utilizes the .Net Web API.    
+
+We seek your approval to design and build an application that reviews micro-breweries.  Craft beer has become a more popular trend and beer lovers are constantly looking for new craft beers to try locally wherever they are.  Our focus is to provide an application that a user can use wherever they are to find breweries where they are.  We will build a server side application that manages the reviews with a .Net web API and stores in an SQL server database.  I will utilize google maps API’s to search for breweries in a nearby area.  The application front end will be developed as a web application using Angular JS that utilizes the .Net Web API.   
+ 
 Team Name: Hoppin Brew
+
 Team Members:
 Jarrod Craven
 Customers
+
 Breweries and beer lovers  
 High Level Requirement
 •	Unregistered Users will be able to write reviews and see reviews of a brewery they are interested in.
