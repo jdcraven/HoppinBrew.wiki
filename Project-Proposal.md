@@ -19,17 +19,28 @@ Jarrod Craven
 
 Customers
 
-Breweries and beer lovers  
+Breweries and beer lovers
+  
 High Level Requirement
+
 •	Unregistered Users will be able to write reviews and see reviews of a brewery they are interested in.
+
 o	Users will be able to write reviews on the brewery itself and beers offered
+
 o	Uses can vote on the helpfulness of the review
+
 •	Registered users will have the ability to see reviews from other users as well as browse breweries in an area.
+
 o	Registered users will have the ability to write reviews on breweries and beer
+
 o	Vote on reviews
+
 o	Add beers to brewery
+
 o	Validate beers belong to brewery
+
 •	Data will be stored in a Microsoft SQL Server database.
+
 •	The front end UI will be provided by a web application using the Angular JS framework.
 
 Technology Used
