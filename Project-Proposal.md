@@ -46,23 +46,23 @@ o	Validate beers belong to brewery
 •	The front end UI will be provided by a web application using the Angular JS framework.
 
 ### Technology Used
-* 	.Net web API for server side functions interacting with the database
-   ** 	C#
-   ** 	JSON/XML
-   ** 	.Net Identity Framework
-   ** 	Hosted on windows server
-* •	Web Application
-* o	Angular JS
-* o	JSON
-* •	IDE Development Tools
-* o	Visual Studio 15’
-* o	Microsoft SQL Server Management Studio
-* o	Source Repository / Version Control / Wiki
-* 	GitHub
+ 	.Net web API for server side functions interacting with the database
+   *	C#
+   *	JSON/XML
+   * 	.Net Identity Framework
+   * 	Hosted on windows server
+	Web Application
+* 	Angular JS
+* 	JSON
+	IDE Development Tools
+* 	Visual Studio 15’
+* 	Microsoft SQL Server Management Studio
+ 	Source Repository / Version Control / Wiki
+* 	GitHub
 
 High Level Database Architecture
-•	Microsoft SQL Server Database
-o	SQL
+	Microsoft SQL Server Database
+*	SQL
 
 
  
