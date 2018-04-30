@@ -21,13 +21,13 @@ Customers
 
 Breweries and beer lovers
   
-High Level Requirement
+### High Level Requirement
 
 •	Unregistered Users will be able to write reviews and see reviews of a brewery they are interested in.
 
-      o	Users will be able to write reviews on the brewery itself and beers offered
+o	Users will be able to write reviews on the brewery itself and beers offered
 
-      o	Uses can vote on the helpfulness of the review
+o	Uses can vote on the helpfulness of the review
 
 •	Registered users will have the ability to see reviews from other users as well as browse breweries in an area.
 
