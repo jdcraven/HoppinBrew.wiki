@@ -47,10 +47,10 @@ o	Validate beers belong to brewery
 
 ### Technology Used
 * 	.Net web API for server side functions interacting with the database
-   * 	C#
-   * 	JSON/XML
-   * 	.Net Identity Framework
-   * 	Hosted on windows server
+   ** 	C#
+   ** 	JSON/XML
+   ** 	.Net Identity Framework
+   ** 	Hosted on windows server
 * •	Web Application
 * o	Angular JS
 * o	JSON
